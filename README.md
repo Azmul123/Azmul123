@@ -17,7 +17,7 @@
 
 <p>
   <a href="https://github.com/Azmul123"><img src="https://img.shields.io/badge/STATUS-ONLINE-00FF75?style=for-the-badge&logo=statuspage&logoColor=030705&labelColor=030705" alt="Status Online" /></a>
-  <a href="https://github.com/Azmul123?tab=repositories"><img src="https://img.shields.io/badge/PUBLIC%20REPOS-17-00D9FF?style=for-the-badge&logo=github&logoColor=00D9FF&labelColor=030705" alt="17 Public Repositories" /></a>
+  <a href="https://github.com/Azmul123?tab=repositories"><img src="https://img.shields.io/badge/PUBLIC%20REPOS-18-00D9FF?style=for-the-badge&logo=github&logoColor=00D9FF&labelColor=030705" alt="18 Public Repositories" /></a>
   <a href="https://www.linkedin.com/in/syed-azmul-haque-29a42b230/"><img src="https://img.shields.io/badge/OPEN%20TO-INTERNSHIPS%20%26%20COLLAB-39FFAA?style=for-the-badge&labelColor=030705" alt="Open to Collaboration" /></a>
 </p>
 
@@ -186,7 +186,7 @@
         <img src="https://img.shields.io/badge/CSS3-030705?style=flat-square&logo=css3&logoColor=39FFAA" alt="CSS3" />
       </p>
       <p>
-        <a href="https://github.com/Azmul123?tab=repositories"><img src="https://img.shields.io/badge/View%20All%2017%20Repos-39FFAA?style=for-the-badge&logo=github&logoColor=030705" alt="View All Repos" /></a>
+        <a href="https://github.com/Azmul123?tab=repositories"><img src="https://img.shields.io/badge/View%20All%2018%20Repos-39FFAA?style=for-the-badge&logo=github&logoColor=030705" alt="View All Repos" /></a>
       </p>
     </td>
   </tr>
@@ -205,27 +205,22 @@
 <div align="center">
 
 <p>
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Azmul123&show_icons=true&hide_border=false&border_color=00FF7544&bg_color=030705&title_color=00FF75&icon_color=00D9FF&text_color=E8FFF0&ring_color=39FFAA" alt="Azmul123 GitHub Stats" />
+  <img height="198" src="./assets/github-stats-card.svg" alt="Azmul123 Verified GitHub Stats" />
   &nbsp;
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azmul123&layout=compact&hide_border=false&border_color=00D9FF44&bg_color=030705&title_color=00D9FF&text_color=E8FFF0" alt="Azmul123 Top Languages" />
+  <img height="198" src="./assets/top-languages-card.svg" alt="Azmul123 Top Languages" />
 </p>
 
 <p>
   <img src="https://streak-stats.demolab.com?user=Azmul123&theme=dark&background=030705&border=00FF7544&ring=00FF75&fire=00D9FF&currStreakLabel=39FFAA&sideLabels=8AA99A&dates=8AA99A&currStreakNum=E8FFF0&sideNums=E8FFF0" alt="Azmul123 GitHub Streak" />
 </p>
 
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Azmul123&bg_color=030705&color=39FFAA&line=00FF75&point=00D9FF&area=true&area_color=00FF75&hide_border=false" width="96%" alt="Azmul123 Contribution Activity Graph" />
-</p>
-
-<sub>If any external SVG analytics card is temporarily rate-limited, verified repository highlights are listed below:</sub>
-
 | Metric | Verified Public Value |
 | :--- | :--- |
 | **GitHub Profile** | [`github.com/Azmul123`](https://github.com/Azmul123) |
-| **Public Repositories** | `17` |
+| **Public Repositories** | `18` |
+| **Total Stars / Forks** | `27` stars · `2` forks |
 | **Most-Starred Repos** | `carromboard` (4★), `github-profile-analyzer` (4★), `portfolio` (3★), `CSS-GradientShadow-Generator-` (3★), `gymdemo` (3★) |
-| **Primary Public Languages** | HTML, JavaScript, C, CSS, TypeScript |
+| **Primary Public Languages** | HTML (5), JavaScript (3), C (2), CSS (1), TypeScript (1) |
 
 </div>
 
@@ -259,15 +254,15 @@
 
 <p>
   <a href="https://github.com/Azmul123">
-    <img src="https://img.shields.io/badge/GitHub-@Azmul123-00FF75?style=for-the-badge&logo=github&logoColor=030705&labelColor=06170E" alt="GitHub @Azmul123" />
+    <img src="https://img.shields.io/badge/GitHub-@Azmul123-06170E?style=for-the-badge&logo=github&logoColor=00FF75&labelColor=030705" alt="GitHub @Azmul123" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/syed-azmul-haque-29a42b230/">
-    <img src="https://img.shields.io/badge/LinkedIn-Syed%20Azmul%20Haque-00D9FF?style=for-the-badge&logo=linkedin&logoColor=030705&labelColor=06170E" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Syed%20Azmul%20Haque-06170E?style=for-the-badge&logo=linkedin&logoColor=00D9FF&labelColor=030705" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="mailto:syedazmul786@gmail.com">
-    <img src="https://img.shields.io/badge/Email-syedazmul786%40gmail.com-39FFAA?style=for-the-badge&logo=gmail&logoColor=030705&labelColor=06170E" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-syedazmul786%40gmail.com-06170E?style=for-the-badge&logo=gmail&logoColor=39FFAA&labelColor=030705" alt="Email" />
   </a>
 </p>
 

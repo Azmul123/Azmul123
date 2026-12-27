@@ -1,0 +1,54 @@
+<svg width="405" height="198" viewBox="0 0 405 198" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Azmul123 Top Languages Card">
+  <defs>
+    <linearGradient id="bgGradL" x1="0" y1="0" x2="405" y2="198" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05110d"/>
+      <stop offset="100%" stop-color="#030705"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00D9FF"/>
+      <stop offset="100%" stop-color="#00FF75"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="403" height="196" rx="12" fill="url(#bgGradL)" stroke="#00D9FF" stroke-opacity="0.38" stroke-width="1.5"/>
+  <path d="M12 24V12H24" stroke="#00D9FF" stroke-width="2" stroke-linecap="round"/>
+  <path d="M393 174V186H381" stroke="#00FF75" stroke-width="2" stroke-linecap="round"/>
+
+  <circle cx="28" cy="30" r="4" fill="#00D9FF"/>
+  <text x="40" y="34" fill="#00D9FF" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.4">TOP LANGUAGES</text>
+  <rect x="24" y="45" width="357" height="1.5" fill="url(#barCyan)" opacity="0.55"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">
+    <!-- HTML: 5 / 12 = 41.7% -->
+    <text x="24" y="69" fill="#E8FFF0">HTML</text>
+    <text x="380" y="69" text-anchor="end" fill="#94B5A4">5 repos · 41.7%</text>
+    <rect x="24" y="75" width="356" height="6" rx="3" fill="#0D2217"/>
+    <rect x="24" y="75" width="148" height="6" rx="3" fill="#00FF75"/>
+
+    <!-- JavaScript: 3 / 12 = 25.0% -->
+    <text x="24" y="99" fill="#E8FFF0">JavaScript</text>
+    <text x="380" y="99" text-anchor="end" fill="#94B5A4">3 repos · 25.0%</text>
+    <rect x="24" y="105" width="356" height="6" rx="3" fill="#0D2217"/>
+    <rect x="24" y="105" width="89" height="6" rx="3" fill="#00D9FF"/>
+
+    <!-- C: 2 / 12 = 16.7% -->
+    <text x="24" y="129" fill="#E8FFF0">C</text>
+    <text x="380" y="129" text-anchor="end" fill="#94B5A4">2 repos · 16.7%</text>
+    <rect x="24" y="135" width="356" height="6" rx="3" fill="#0D2217"/>
+    <rect x="24" y="135" width="59" height="6" rx="3" fill="#39FFAA"/>
+
+    <!-- CSS: 1 / 12 = 8.3% -->
+    <text x="24" y="159" fill="#E8FFF0">CSS</text>
+    <text x="166" y="159" text-anchor="end" fill="#94B5A4">8.3%</text>
+    <rect x="24" y="165" width="142" height="6" rx="3" fill="#0D2217"/>
+    <rect x="24" y="165" width="28" height="6" rx="3" fill="#00D9FF"/>
+
+    <!-- TypeScript: 1 / 12 = 8.3% -->
+    <text x="210" y="159" fill="#E8FFF0">TypeScript</text>
+    <text x="380" y="159" text-anchor="end" fill="#94B5A4">8.3%</text>
+    <rect x="210" y="165" width="170" height="6" rx="3" fill="#0D2217"/>
+    <rect x="210" y="165" width="32" height="6" rx="3" fill="#00FF75"/>
+
+    <text x="24" y="186" fill="#6F8E7F" font-size="10">Primary language across 12 detected public repositories</text>
+  </g>
+</svg>

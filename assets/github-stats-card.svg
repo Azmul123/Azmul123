@@ -1,0 +1,48 @@
+<svg width="485" height="198" viewBox="0 0 485 198" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Azmul123 GitHub Telemetry Card">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="485" y2="198" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05110b"/>
+      <stop offset="100%" stop-color="#030705"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00FF75"/>
+      <stop offset="100%" stop-color="#00D9FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="483" height="196" rx="12" fill="url(#bgGrad)" stroke="#00FF75" stroke-opacity="0.38" stroke-width="1.5"/>
+  <!-- Corner brackets -->
+  <path d="M12 24V12H24" stroke="#00FF75" stroke-width="2" stroke-linecap="round"/>
+  <path d="M473 174V186H461" stroke="#00D9FF" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Header -->
+  <circle cx="28" cy="30" r="4" fill="#00FF75"/>
+  <text x="40" y="34" fill="#00FF75" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.4">AZMUL123 // GITHUB STATS</text>
+  <rect x="24" y="45" width="437" height="1.5" fill="url(#accentBar)" opacity="0.55"/>
+
+  <!-- Stat rows -->
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13">
+    <text x="26" y="74" fill="#94B5A4">★  Total Stars Earned</text>
+    <text x="330" y="74" fill="#E8FFF0" font-weight="700" font-size="15">27</text>
+
+    <text x="26" y="101" fill="#94B5A4">◈  Public Repositories</text>
+    <text x="330" y="101" fill="#00FF75" font-weight="700" font-size="15">18</text>
+
+    <text x="26" y="128" fill="#94B5A4">⑂  Total Forks</text>
+    <text x="330" y="128" fill="#E8FFF0" font-weight="700" font-size="15">2</text>
+
+    <text x="26" y="155" fill="#94B5A4">◉  Followers / Following</text>
+    <text x="330" y="155" fill="#00D9FF" font-weight="700" font-size="15">5 / 2</text>
+
+    <text x="26" y="180" fill="#6F8E7F" font-size="11">Verified Public GitHub Data · Member Since May 2021</text>
+  </g>
+
+  <!-- Right radar ring emblem -->
+  <g transform="translate(422, 114)">
+    <circle r="38" stroke="#00FF75" stroke-opacity="0.22" stroke-width="1.5"/>
+    <circle r="38" stroke="url(#accentBar)" stroke-width="3.5" stroke-dasharray="178 240" stroke-linecap="round" transform="rotate(-90)"/>
+    <circle r="27" stroke="#00D9FF" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 4"/>
+    <text y="-2" text-anchor="middle" fill="#00FF75" font-family="ui-monospace, Consolas, monospace" font-size="17" font-weight="700">18</text>
+    <text y="13" text-anchor="middle" fill="#8AA99A" font-family="ui-monospace, Consolas, monospace" font-size="9" letter-spacing="1">REPOS</text>
+  </g>
+</svg>
